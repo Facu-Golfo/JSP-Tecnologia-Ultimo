@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Búsquedas activas de personal en JSP: 9 vacantes en 3 perfiles IT." />
+  <meta name="theme-color" content="#2b4dff" />
+  <title>JSP — Búsquedas activas de personal</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232b4dff'/%3E%3Ctext x='31' y='45' font-family='Arial Black,Arial' font-size='36' font-weight='900' fill='%23f3efe7' text-anchor='middle'%3EJ%3C/text%3E%3Ccircle cx='48' cy='15' r='7' fill='%23f3efe7'/%3E%3C/svg%3E" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+
+  <div class="loader" id="loader" aria-hidden="true">
+    <div class="loader__inner">
+      <span class="loader__logo">JSP<span class="header__dot">.</span></span>
+      <div class="loader__bar"><span></span></div>
+      <span class="loader__label">Cargando</span>
+    </div>
+  </div>
+  <script src="assets/js/loader.js"></script>
+
+  <div class="grain" aria-hidden="true"></div>
+  <div class="progress" aria-hidden="true"><span id="progressBar"></span></div>
+
+  <header class="detail-nav">
+    <div class="detail-nav__top">
+      <a class="detail-nav__logo" href="index.html" aria-label="JSP inicio">JSP<span class="header__dot">.</span></a>
+      <nav class="detail-nav__links" aria-label="Principal">
+        <a href="index.html#hero">Inicio</a>
+        <a href="index.html#servicios">Servicios</a>
+        <a href="index.html#proyectos">Trabajos</a>
+        <a href="busquedas.html" aria-current="page">Búsquedas de personal</a>
+        <a href="contacto.html">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="contact jobs">
+      <div class="contact__head jobs__head">
+        <span class="tag">Búsquedas de personal</span>
+        <h1 class="section-title" data-title-reveal>Búsquedas activas de personal</h1>
+        <p class="contact__intro">Estamos ampliando nuestro equipo con <strong>9 vacantes en 3 perfiles IT</strong>. Si te apasiona la tecnología y querés desarrollarte brindando soluciones a empresas, conocé las posiciones disponibles y envianos tu CV.</p>
+      </div>
+
+      <div class="jobs__meta">
+        <div class="jobs__meta-item">
+          <span class="jobs__meta-label">Modalidad</span>
+          <span class="jobs__meta-value">Presencial · Zárate – Campana</span>
+        </div>
+        <div class="jobs__meta-item">
+          <span class="jobs__meta-label">Horario</span>
+          <span class="jobs__meta-value">Lunes a viernes de 8 a 15 h</span>
+        </div>
+      </div>
+
+      <div class="jobs__list">
+        <article class="job-card">
+          <div class="job-card__head">
+            <span class="job-card__num">01</span>
+            <h2 class="job-card__title">Especialista de Service Desk IT</h2>
+            <span class="job-card__badge">3 vacantes</span>
+          </div>
+          <ul class="job-card__list">
+            <li>1 año de experiencia en Service Desk corporativo.</li>
+            <li>Conocimientos de ITIL: incidentes y requerimientos.</li>
+            <li>Manejo de herramientas ITSM, SLA y bases de conocimiento.</li>
+          </ul>
+          <p class="job-card__tasks"><span>Tareas</span> Atención y soporte remoto a usuarios, gestión de tickets y resolución básica de incidentes.</p>
+        </article>
+
+        <article class="job-card">
+          <div class="job-card__head">
+            <span class="job-card__num">02</span>
+            <h2 class="job-card__title">Técnico de redes, cableado y campo</h2>
+            <span class="job-card__badge">5 vacantes</span>
+          </div>
+          <ul class="job-card__list">
+            <li>1 año en cableado estructurado corporativo o industrial.</li>
+            <li>Conocimiento de las normas ANSI/TIA/EIA 568 y 569.</li>
+            <li>Manejo de herramientas de conectorización, identificación y prueba.</li>
+          </ul>
+          <p class="job-card__tasks"><span>Tareas</span> Soporte de redes, telefonía y Wi-Fi, y cableado de cobre y fibra óptica.</p>
+        </article>
+
+        <article class="job-card">
+          <div class="job-card__head">
+            <span class="job-card__num">03</span>
+            <h2 class="job-card__title">Servidores e infraestructura IT</h2>
+            <span class="job-card__badge">1 vacante</span>
+          </div>
+          <ul class="job-card__list">
+            <li>3 años en administración de servidores y soporte de infraestructura.</li>
+            <li>Active Directory (usuarios, grupos y GPO básicas), RAID y backup.</li>
+            <li>ITIL Foundation v3 o ITIL 4 vigente (deseable, no excluyente).</li>
+          </ul>
+          <p class="job-card__tasks"><span>Tareas</span> Soporte de Windows Server y Linux, monitoreo, backups y virtualización.</p>
+        </article>
+      </div>
+
+      <div class="jobs__cta">
+        <a class="btn btn--accent" href="https://mail.google.com/mail/?view=cm&fs=1&to=info@jsp.com.ar&su=Postulaci%C3%B3n%20a%20b%C3%BAsqueda%20de%20personal" target="_blank" rel="noopener noreferrer" data-magnetic>Enviar mi CV</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__inner">
+      <div class="footer__brand">
+        <span class="footer__logo">JSP<span class="dot"></span></span>
+        <p class="footer__tag">Servicios tecnológicos para empresas e industrias.</p>
+      </div>
+      <div class="footer__nav">
+        <a href="index.html#servicios">Servicios</a>
+        <a href="index.html#proyectos">Trabajos</a>
+        <a href="contacto.html">Contacto</a>
+      </div>
+      <div class="footer__social">
+        <a href="#">Instagram</a>
+        <a href="#">LinkedIn</a>
+        <a href="#">Behance</a>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <span>© <span id="year"></span> JSP</span>
+      <span class="footer__bottom-note">Todos los derechos reservados.</span>
+      <a class="footer__toplink" href="index.html#hero">Volver al inicio ↑</a>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://unpkg.com/lenis@1.1.14/dist/lenis.min.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
